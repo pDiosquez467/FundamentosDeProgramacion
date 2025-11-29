@@ -1,0 +1,14 @@
+
+
+Para cada arreglo de numeros listado a continuación, mencionar qué algoritmo
+utilizaría para ordenarlo de manera ascendente, de manera que sea lo más
+eficiente posible. Justificar la decisión explicando por qué el algoritmo es
+el mejor para el caso y mencionar cuál es la complejidad temporal que tiene
+para el caso.
+Importante: la mejor manera de ordenar no necesariamente es uno de los 4
+algoritmos de ordenamiento que vimos en clase.
+
+[1,0,2,3,4,6,7,5,8,9] // Inserción, pues hace sólo 3 intercambios >> Complejidad temp: O(n) (en este caso), Complejidad esp: O(1)  
+[0,9,5,4,7,2,3,8,1,6] // Quicksort, eligiendo como pivote el último elemento. >> Complejidad: O(n log(n))
+[9,8,7,6,5,4,3,2,1,0] // Invertir el arreglo >> Complejidad: O(n)
+

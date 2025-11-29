@@ -1,0 +1,20 @@
+Implementar una función que reciba una cadena y que cuente en la misma la
+cantidad de palabras que empiezan y terminan con la misma letra,
+indistintamente de si alguna de éstas es mayúscula y la otra minúscula.
+
+Aclaración: el texto solo contiene palabras separadas por espacios.
+No contiene signos de puntuación de ningún tipo.
+
+def cantidad_palabras_cerradas(cadena) -> int:
+	palabras = cadena.split()
+	cant = 0
+	for palabra in palabras:
+		if empieza_y_termina_igual(palabra):
+			cant += 1
+	return cant 
+
+
+def empieza_y_termina_igual(palabra: str) -> bool:
+	if not palabra:
+		return False 
+	return palabra[0].lower() == palabra[-1].lower()

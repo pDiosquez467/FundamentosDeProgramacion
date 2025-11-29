@@ -1,0 +1,35 @@
+# Dado el siguiente arreglo: [2,1,3,4,5,6,7,8]:
+
+# a. Si se ordena utilizando el algoritmo de Quicksort tomando al primer elemento como su pivote, ¿qué complejidad tendría?
+
+Algunos pasos del ordenamiento:
+
+1. [1] [2] [3,4,5,6,7,8]
+2. [3] [4,5,6,7,8]
+3. [4] [5,6,7,8]
+...
+La altura del aŕbol de recursión es similar a la cantidad de elementos -> Complejidad temporal: O(n**2)
+
+# b. ¿Se lograría una mejora utilizando el mismo algoritmo con otro pivote? ¿Por qué?
+Sí. Podría utilizar el elemento que se encuentra en la mitad del arreglo.
+
+Algunos pasos del seguimiento:
+                  [5] 
+                                       
+     [2,1,3,4]        ||       [6,7,8]
+
+            [3]                     [7]
+    [2,1]            [4]  ||  [6]           [8]
+
+[1]       [2] 
+
+>> [1,2,3,4,5,6,7,8]
+
+
+En este caso la complejidad sería O(n log(n)).
+
+# c. Realizar un seguimiento del algoritmo de menor complejidad entre los pasos a) y b). --> Hecho
+
+# d. ¿Utilizarías otro algoritmo para ordenar este arreglo? ¿Por qué?
+Sí, como el arreglo está parcialmente ordenado, utilizaría Inserción. Solo haría un intercambio, en la primer
+iteración y la complejidad en este caso sería O(n).

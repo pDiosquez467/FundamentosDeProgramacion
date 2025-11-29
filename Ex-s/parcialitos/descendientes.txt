@@ -1,0 +1,24 @@
+# Existiendo la clase Persona, que posee el método obtener_hijos() -> List[Persona], se pide implementar una función contar_descendientes(persona: Persona) -> int que cuente cuántos descendientes tiene dicha persona (es decir, hijos + nietos + bisnietos + etc), utilizando recursión.
+
+def contar_descendientes(persona: Persona) -> int:
+    """
+    Cuenta el número total de descendientes de una persona.
+
+    Esta función utiliza recursión para contar no solo los hijos directos de 
+    la persona, sino también todos los descendientes a través de generaciones 
+    sucesivas (nietos, bisnietos, etc.).
+
+    Parámetros:
+    persona (Persona): La instancia de la clase Persona de la cual se desean 
+                       contar los descendientes.
+
+    Retorna:
+    int: El número total de descendientes de la persona. 
+         Si la persona no tiene hijos, se retorna 0.
+    """
+    hijos = persona.obtener_hijos()
+    if not hijos:
+        return 0
+    
+    descendientes = list(map(contar_descendientes, hijos))
+    return len(hijos) + sum(descendientes)
